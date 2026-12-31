@@ -1,0 +1,63 @@
+/* Add these rules to the existing scrapbook styles. All original styling stays intact. */
+.hug{
+  position:relative;
+  overflow:visible;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(8px,3vw,22px);
+  font-size:clamp(48px,15vw,76px);
+  line-height:1.2;
+  margin:24px auto;
+  min-height:110px;
+}
+.hug.hugging{animation: hugPulse .85s ease-in-out 2}
+.hug.hugging::after{
+  content:"";
+  position:absolute;
+  inset:-12px -20px;
+  border:2px solid #e98baa;
+  border-radius:48%;
+  animation:hugRipple 1.25s ease-out 2;
+  pointer-events:none;
+}
+#hugMessage{
+  margin:12px auto 18px;
+  padding:16px 18px;
+  max-width:360px;
+  border:1px dashed #e8c3ce;
+  border-radius:18px;
+  background:#fffdf9;
+  color:#78465b;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(18px,5vw,23px);
+  animation:fade .45s ease both;
+}
+.floating-heart{
+  position:absolute;
+  bottom:4px;
+  z-index:3;
+  color:#dc809b;
+  font-size:22px;
+  pointer-events:none;
+  animation:heartFloat 2.8s ease-out forwards;
+}
+#hugButton:disabled{opacity:.85;cursor:default}
+@keyframes hugPulse{
+  0%,100%{transform:scale(1)}
+  25%{transform:scale(1.12) rotate(-2deg)}
+  55%{transform:scale(.96) rotate(2deg)}
+  75%{transform:scale(1.08)}
+}
+@keyframes hugRipple{
+  0%{transform:scale(.8);opacity:.8}
+  100%{transform:scale(1.25);opacity:0}
+}
+@keyframes heartFloat{
+  0%{transform:translate(0,0) scale(.7) rotate(0deg);opacity:0}
+  15%{opacity:1}
+  100%{transform:translate(var(--drift),-230px) scale(1.25) rotate(18deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .hug.hugging,.hug.hugging::after,.floating-heart{animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
