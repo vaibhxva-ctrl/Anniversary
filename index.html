@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff4f0" />
+  <meta name="description" content="A tiny interactive anniversary world made with love for Het, from Vaibhav." />
+  <title>For my Rasmalaiii ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>♡</span><span>✦</span><span>♥</span></div>
+  <header class="topbar"><span class="tiny-heart">♥</span><span>VAIBHAV <i>×</i> HET</span><span class="top-date">03 · 01 · 2027</span></header>
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="sticker sticker-one">made with<br>love ♡</div>
+      <div class="hero-art" aria-label="Cute cartoon couple illustration" role="img">
+        <div class="sun-doodle"></div><div class="heart-doodle">♥</div>
+        <div class="cartoon couple-left"><div class="hair h1"></div><div class="face"><i class="eye e1"></i><i class="eye e2"></i><i class="cheek c1"></i><i class="cheek c2"></i><i class="smile"></i></div><div class="body b1"></div></div>
+        <div class="cartoon couple-right"><div class="hair h2"></div><div class="face"><i class="eye e1"></i><i class="eye e2"></i><i class="cheek c1"></i><i class="cheek c2"></i><i class="smile"></i></div><div class="body b2"></div></div>
+        <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">♡</span>
+      </div>
+      <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+      <h1>For my<br><em>Rasmalaiii</em><span class="pink-dot">♡</span></h1>
+      <p class="hero-copy">Hey Het… Vaibhav has a tiny surprise for you.</p>
+      <button class="primary" data-go="quiz">Open your surprise <span>♡</span></button>
+      <p class="micro">best experienced with a little smile</p>
+    </section>
+
+    <section class="screen section-screen" id="quiz">
+      <div class="section-kicker">01 / A VERY IMPORTANT TEST</div>
+      <div class="speech-bubble" id="quizBubble">No pressure, Rasmalaiii. I totally won't judge. 👀</div>
+      <div class="mini-couple" aria-hidden="true"><span>૮ ˶ᵔ ᵕ ᵔ˶ ა</span><span>૮ ˶• ﻌ •˶ ა</span></div>
+      <h2>How well do you<br><em>know us?</em></h2>
+      <div class="quiz-card">
+        <div class="quiz-progress"><span id="quizCount">QUESTION 1 OF 3</span><div><i id="quizProgress"></i></div></div>
+        <h3 id="questionText">Who is the bigger baby? 🧸</h3>
+        <div class="answers" id="answers"></div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+        <button class="text-button hidden" id="nextQuestion">Next question →</button>
+      </div>
+      <button class="quiet-button" data-go="journey">Skip to the cute stuff →</button>
+    </section>
+
+    <section class="screen section-screen" id="journey">
+      <div class="section-kicker">02 / LITTLE THINGS, BIG FEELINGS</div>
+      <h2>Our own little<br><em>universe</em></h2>
+      <p class="section-copy">Tap each heart. I hid a few tiny reminders in here.</p>
+      <div class="heart-path">
+        <button class="path-heart" data-note="You make ordinary days feel like our days. ♡" aria-label="Open first hidden note">♡<small>01</small></button>
+        <button class="path-heart" data-note="Your silly side is one of my favourite places to be. ♡" aria-label="Open second hidden note">♡<small>02</small></button>
+        <button class="path-heart" data-note="And somehow, even after all the teasing, you're still my favourite person. ♡" aria-label="Open third hidden note">♡<small>03</small></button>
+      </div>
+      <div class="note-card" id="noteCard" aria-live="polite">Choose a heart to uncover a little note ✨</div>
+      <button class="primary" data-go="memories">Open our photo album <span>♡</span></button>
+    </section>
+
+    <section class="screen section-screen memories-screen" id="memories">
+      <div class="section-kicker">03 / OUR LITTLE PHOTO MUSEUM</div>
+      <h2>Proof that we're<br><em>adorable</em></h2>
+      <p class="section-copy">Tap a photo to make it bigger. Captions can be personalised with your real memories.</p>
+      <div class="photo-grid" id="photoGrid"></div>
+      <button class="primary" data-go="letter">One last thing, Het… <span>♡</span></button>
+    </section>
+
+    <section class="screen letter-screen" id="letter">
+      <div class="section-kicker">04 / FROM MY HEART TO YOURS</div>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your letter"><div class="envelope-back"></div><div class="letter-paper"><span>for my favourite person</span><b>To my<br>Rasmalaiii ♡</b></div><div class="envelope-flap"></div><div class="envelope-heart">♥</div></div>
+      <h2>A little letter,<br><em>just for you</em></h2>
+      <p class="section-copy" id="letterIntro">There's something I want you to read in my own words.</p>
+      <button class="primary" id="openLetter">Open my letter <span>♡</span></button>
+      <article class="letter-content hidden" id="letterContent">
+        <p class="letter-placeholder">Your original anniversary letter belongs here, exactly as you wrote it — every word, spelling and little extra letter preserved. It hasn't been inserted yet because I don't have the full original text in this conversation.</p>
+        <p class="signoff">Yourrr bhondhu bacchaaaaaa ♡</p>
+      </article>
+      <p class="micro">The letter section is ready; the original wording still needs to be added before you publish.</p>
+      <button class="primary hidden" id="toHug">Come here, you 🫂 <span>♡</span></button>
+    </section>
+
+    <section class="screen final-screen" id="hug">
+      <div class="section-kicker">05 / ONE LAST THING</div>
+      <div class="hug-scene" id="hugScene" aria-label="Two cartoon people hugging"><div class="hug-heart">♥</div><div class="hug-person person-a"><div class="hug-head"></div><div class="hug-body"></div><div class="hug-arm"></div></div><div class="hug-person person-b"><div class="hug-head"></div><div class="hug-body"></div><div class="hug-arm"></div></div></div>
+      <h2>Come get your<br><em>hug, Rasmalaiii.</em></h2>
+      <p class="section-copy">A very real hug, delivered through a very tiny screen.</p>
+      <button class="primary" id="hugButton">Give me a hug 🫂</button>
+      <div class="final-message hidden" id="finalMessage"><p>Happy Anniversary, Het.</p><h3>You're my favourite<br>little universe. ♡</h3><span>— Vaibhav</span><div class="final-photo"><img src="assets/21942.jpg" alt="Vaibhav and Het together" /></div><button class="quiet-button" id="restart">Start our little world again ↻</button></div>
+    </section>
+  </main>
+  <footer>made with all the love in the world <span>♥</span></footer>
+  <dialog id="photoDialog"><button class="close-dialog" id="closeDialog" aria-label="Close photo">×</button><img id="dialogImage" src="" alt="A memory of Vaibhav and Het"/><p id="dialogCaption"></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
